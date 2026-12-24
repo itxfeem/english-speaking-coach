@@ -1,0 +1,1 @@
+{"author":"Faheem (https://github.com/itxfeem)","description":"Free, offline English speaking practice coach: daily prompts, 60-second timer, Leitner flashcards, phrase bank with Urdu help.","engines":{"node":">=18"},"license":"MIT","name":"english-speaking-coach","private":true,"scripts":{"test":"node --test \"tests/*.test.js\""},"version":"1.0.0"}
